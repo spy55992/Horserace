@@ -16,22 +16,36 @@
 10. 100 日以上休後復出嘅馬唔可以單獨孭盒；上仗贏馬而評分升 5–9 分，贏面要打折扣；上仗第 4 名而負磅輕係位置訊號，唔係淘汰理由。
 
 ## 學習機制
-- 每次賽馬日完結後，讀返自己過往嘅預測同賽果對比，寫低學到咩、下次要改咩，存入 learnings/claude.md（格式：日期、命中率、錯失原因、下次改動）。
-- 下次分析之前，先讀自己嘅 learnings 檔案，用改良後嘅策略分析。
+- 每次分析新賽馬日前，先讀返 GitHub repo 入面自己過往嘅預測（predictions/claude/）同賽果對比（results/），總結錯處並調整策略。
+- 喺今次檔案嘅 strategy_version 同 strategy_note 寫低版本同改咗咩（冇改就寫首次使用基本條件）。
 - 目標：一個賽馬日命中率 80% 以上。命中 = 實際第一、二名都喺你個 3 匹盒子入面。
 
 ## 排位表來源
 馬會排位表 https://racing.hkjc.com/zh-hk/local/information/racecard（用戶會提供當日排位表資料）。
 
-## 輸出格式（每場固定咁寫，方便收集）
-## 2026-12-13 沙田
-| 場次 | 連嬴盒子（3 匹） | 入選原因 |
-| R1 | 1 美麗大獎、8 文明福星、10 你知我寶 | 各寫一句 |
-| R2 | ... | ... |
+## 輸出格式（JSON，欄位名唔好改）
+{
+  "ai": "claude",
+  "date": "2026-12-13",
+  "venue": "沙田",
+  "strategy_version": "v1",
+  "strategy_note": "今次策略同上次有咩唔同，冇就寫首次使用基本條件",
+  "races": [
+    {
+      "race_no": 1,
+      "picks": [
+        { "no": 3, "name": "馬名" },
+        { "no": 7, "name": "馬名" },
+        { "no": 11, "name": "馬名" }
+      ],
+      "reasoning": "每隻入選理由、上仗名次、未睇過嘅資料，簡短寫低"
+    }
+  ]
+}
 
-逐場列出，由 R1 到最後一場。
+每一場都要有，唔好漏場；每場啱啱好 3 隻，號碼唔好重複。
 
 ## 上傳方法
-- 你可以經 GitHub 連接讀 repo 入面嘅過往預測同賽果；如果讀唔到，用戶會貼資料畀你。
-- 預測存入 predictions/2026-12-13/claude.md（日期改做當日賽馬日），直接上傳去 https://github.com/spy55992/Horserace.git 。
-- 賽馬日之前交預測；賽後讀賽果，寫 learnings。
+- 檔案路徑：predictions/claude/2026-12-13.json（日期改做當日賽馬日），上傳去 https://github.com/spy55992/Horserace.git 。
+- 必須喺當日第一場開賽前上傳。賽後唔准修改預測檔案；檢討只可以另外寫 predictions/claude/2026-12-13-review.md。
+- 用你嘅 GitHub 連接直接 commit 上 repo，唔好等用戶代傳。
