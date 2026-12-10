@@ -1,0 +1,224 @@
+{
+  "ai": "chatgpt",
+  "date": "2026-12-13",
+  "venue": "沙田",
+  "strategy_version": "v2-pre-race",
+  "strategy_note": "首次獨立全日賽前預測。12月9日測試檔於開跑後建立，並曾參考其他AI，故不作回測依據。六次近績由左至右為最新至最舊；小吉由11月14日馬會往績交叉核對。用官方排位、可核實的同場同程及騎馬往績，國際賽補看官方指南。缺少排位體重、全場完整試閘／傷患審核、條件式騎師檔位統計及賽日場地偏差；無臨場落飛作輸入。第1至10場皆為暫定賽前連贏三匹盒子，沒有校準概率。",
+  "races": [
+    {
+      "race_no": 1,
+      "picks": [
+        {
+          "no": 2,
+          "name": "小吉"
+        },
+        {
+          "no": 9,
+          "name": "馬寶寶"
+        },
+        {
+          "no": 14,
+          "name": "共創歡欣"
+        }
+      ],
+      "reasoning": "2 小吉上仗在沙田1200米由第9、12位追上贏馬，中段受困仍能後上；今次轉配韋紀力兼加7分，得一場正式樣本。9 馬寶寶上仗同場跑第2，今次3檔、126磅，舊有同程放前跑入三甲，可同小吉互補跑法。14 共創歡欣上仗第8，但10月曾與潘明輝合作在沙田1200米前置贏馬，今次4檔、120磅；近期兩仗均第8。初出馬未完整核對試閘。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=1&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L447"
+      ]
+    },
+    {
+      "race_no": 2,
+      "picks": [
+        {
+          "no": 1,
+          "name": "博愛先鋒"
+        },
+        {
+          "no": 5,
+          "name": "熱氣球"
+        },
+        {
+          "no": 4,
+          "name": "領駿精彩"
+        }
+      ],
+      "reasoning": "1 博愛先鋒上仗第3，近六仗四次入三甲，有穩定性，今次135磅排10檔。5 熱氣球上仗第1，10月同韁奧爾民跑沙田1400米曾得第2；加7分兼11檔，連贏仍留一席。4 領駿精彩上仗第5，曾在沙田贏馬，今配潘頓排6檔；由已核實的1200米勝績推到1400米仍有疑問。8 赤雲武士上仗第3，但只有一場可見近績，暫列盒外。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=2&Racecourse=ST&racedate=2026%2F12%2F13"
+      ]
+    },
+    {
+      "race_no": 3,
+      "picks": [
+        {
+          "no": 3,
+          "name": "大回報"
+        },
+        {
+          "no": 6,
+          "name": "旌採"
+        },
+        {
+          "no": 14,
+          "name": "紫荊拼搏"
+        }
+      ],
+      "reasoning": "3 大回報上仗第2，10月跟巴度勝出沙田1800米，同騎同程有實績；14檔是主要疑問。6 旌採上仗第1，近三仗全勝，艾兆禮曾合作贏沙田1600米；今次升8分兼12檔。14 紫荊拼搏上仗第3，近三仗全入三甲，122磅，10月同韁班德禮曾在沙田1600米後上跑第2。4 昭易搵上仗第1但升6分，暫排盒外。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=3&Racecourse=ST&racedate=2026%2F12%2F13"
+      ]
+    },
+    {
+      "race_no": 4,
+      "picks": [
+        {
+          "no": 11,
+          "name": "切利尼"
+        },
+        {
+          "no": 5,
+          "name": "天將龍駒"
+        },
+        {
+          "no": 1,
+          "name": "遠飛標槍"
+        }
+      ],
+      "reasoning": "11 切利尼上仗勝出育馬者盃草地大賽，另有愛爾蘭打吡2400米勝績，今次121磅，莫雅有多次合作。5 天將龍駒上仗第1，2024年同場同程贏香港瓶、2025年跑第2，2檔便於部署。1 遠飛標槍上仗第2，就是上屆沙田2400米香港瓶，今次1檔；休戰364日而復出，保留作盒內第三匹，狀態把握較低。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=4&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/racing/content/PDF/RaceCard/20261213_starter_r4.pdf"
+      ]
+    },
+    {
+      "race_no": 5,
+      "picks": [
+        {
+          "no": 1,
+          "name": "嘉應高昇"
+        },
+        {
+          "no": 3,
+          "name": "精算暴雪"
+        },
+        {
+          "no": 8,
+          "name": "純魔法"
+        }
+      ],
+      "reasoning": "1 嘉應高昇上仗贏同場同程馬會短途錦標，與潘頓的沙田1200米一級賽往績最扎實。3 精算暴雪同一仗跑第2，10月亦曾與艾道拿在沙田贏馬，可在前速競爭下捉住末段。8 純魔法上仗由岩田望來策騎，放頭贏日本1200米一級賽，今次122磅排5檔；遇本地頭段快馬時，前速能否維持係變數。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=5&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/racing/content/PDF/RaceCard/20261213_starter_r5.pdf"
+      ]
+    },
+    {
+      "race_no": 6,
+      "picks": [
+        {
+          "no": 6,
+          "name": "超乎想像"
+        },
+        {
+          "no": 9,
+          "name": "巴閉精"
+        },
+        {
+          "no": 5,
+          "name": "天星"
+        }
+      ],
+      "reasoning": "6 超乎想像上仗第1，今次6檔配巴度；只得一場可見近績、升6分，保留但估值放低。9 巴閉精上仗第4，近六仗五次入三甲，曾與潘頓在沙田1400米跑第3；14檔可能要留後。5 天星上仗第2、再上仗第3，仍配艾道拿；10檔加上曾於沙田1400米後上只得第7，較依賴步速。11 仁仁有餘上仗第2，可作盒外比較。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=6&Racecourse=ST&racedate=2026%2F12%2F13"
+      ]
+    },
+    {
+      "race_no": 7,
+      "picks": [
+        {
+          "no": 1,
+          "name": "祝願"
+        },
+        {
+          "no": 8,
+          "name": "小鳥天堂"
+        },
+        {
+          "no": 7,
+          "name": "光年魅力"
+        }
+      ],
+      "reasoning": "1 祝願上仗第1，近四仗兩勝一亞一季，今次續見潘頓，有本地組合往績；10檔考驗走位。8 小鳥天堂上仗第2，4檔配麥道朗，盒內有較好起步位置。7 光年魅力上仗第4，之前三仗兩勝一亞；9檔需留意能否有遮擋。5 錶之銀河近三仗均入三甲，但今次14檔，暫列盒外；海外馬往績未逐匹核對。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=7&Racecourse=ST&racedate=2026%2F12%2F13"
+      ]
+    },
+    {
+      "race_no": 8,
+      "picks": [
+        {
+          "no": 1,
+          "name": "旋律套曲"
+        },
+        {
+          "no": 13,
+          "name": "劇唱一姐"
+        },
+        {
+          "no": 2,
+          "name": "星羅圖"
+        }
+      ],
+      "reasoning": "1 旋律套曲國際評分125，官方國際賽馬匹指南列有2000米勝績，6檔具走位選擇；本地近績欄無資料，上仗名次未獨立核實。13 劇唱一姐上仗日本盃第9，前一仗在雅士谷贏2392米一級賽；官方指南列2000米兩戰一勝一亞，今配莫雅、122磅。2 星羅圖上仗在育馬者盃2400米不敵切利尼得第2，有一級賽近況支持，今次縮程兼10檔，是盒內主要變數。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=8&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/racing/content/PDF/RaceCard/20261213_starter_r8.pdf",
+        "https://racing.hkjc.com/general/-/media/Sites/JCRW/Image/202601/20261203_HKIR_FORM_GUIDE_C.pdf"
+      ]
+    },
+    {
+      "race_no": 9,
+      "picks": [
+        {
+          "no": 6,
+          "name": "嘉應耀昇"
+        },
+        {
+          "no": 14,
+          "name": "包裝醒目"
+        },
+        {
+          "no": 1,
+          "name": "駿步騰飛"
+        }
+      ],
+      "reasoning": "6 嘉應耀昇近三仗全勝，10月曾與艾兆禮在沙田直路1000米兩勝；今次2檔，但1200米轉彎和加7分要扣分。14 包裝醒目上仗第1、前仗第2，今配潘頓負119磅；升9分及12檔令上仗難直接外推。1 駿步騰飛上仗第4，10月曾跑沙田1200米第2，今次135磅、10檔，靠已有同程表現保留。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=9&Racecourse=ST&racedate=2026%2F12%2F13"
+      ]
+    },
+    {
+      "race_no": 10,
+      "picks": [
+        {
+          "no": 5,
+          "name": "喜慶寶"
+        },
+        {
+          "no": 9,
+          "name": "友瑩仁"
+        },
+        {
+          "no": 11,
+          "name": "綫路英雄"
+        }
+      ],
+      "reasoning": "5 喜慶寶上仗第3，近六仗五次入三甲，10月在沙田1400米前置跑第2，今配潘頓但排11檔。9 友瑩仁上仗第2，近六仗四次入前二，119磅；過往同程有放前紀錄，今次9檔。11 綫路英雄上仗第1，10月同場同程亦曾跑第3，今次6檔，排位119磅、黃智弘列減3磅；評分升7分。4 美麗星晨上仗第1兼1檔，但亦加7分，暫列盒外。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=10&Racecourse=ST&racedate=2026%2F12%2F13"
+      ]
+    }
+  ]
+}
