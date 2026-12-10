@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-09",
+  "venue": "跑馬地",
+  "races": [
+    {"race_no": 1, "result_first": {"no": 1, "name": "領航多福"}, "result_second": {"no": 11, "name": "果然僥倖"}, "quinella_payout": 69},
+    {"race_no": 2, "result_first": {"no": 6, "name": "你是我的"}, "result_second": {"no": 11, "name": "步風雷"}, "quinella_payout": 3054},
+    {"race_no": 3, "result_first": {"no": 9, "name": "創寶駒"}, "result_second": {"no": 3, "name": "環球英雄"}, "quinella_payout": 289},
+    {"race_no": 4, "result_first": {"no": 7, "name": "鄉村威龍"}, "result_second": {"no": 8, "name": "路路勁"}, "quinella_payout": 280},
+    {"race_no": 5, "result_first": {"no": 8, "name": "勤德天下"}, "result_second": {"no": 4, "name": "赤風驪"}, "quinella_payout": 261},
+    {"race_no": 6, "result_first": {"no": 10, "name": "領袖勁力"}, "result_second": {"no": 11, "name": "昇龍戰駒"}, "quinella_payout": 791.5},
+    {"race_no": 7, "result_first": {"no": 6, "name": "泰力"}, "result_second": {"no": 4, "name": "風將"}, "quinella_payout": 128.5},
+    {"race_no": 8, "result_first": {"no": 5, "name": "財將"}, "result_second": {"no": 1, "name": "隨想曲"}, "quinella_payout": 149.5},
+    {"race_no": 9, "result_first": {"no": 5, "name": "天道鐵驥"}, "result_second": {"no": 4, "name": "幸運派彩"}, "quinella_payout": 149}
+  ]
+}
