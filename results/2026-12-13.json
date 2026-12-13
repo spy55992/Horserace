@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-13",
+  "venue": "沙田",
+  "races": [
+    {
+      "race_no": 1,
+      "result_first": {
+        "no": 9,
+        "name": "馬寶寶"
+      },
+      "result_second": {
+        "no": 3,
+        "name": "機械之星"
+      },
+      "quinella_payout": 332.5
+    },
+    {
+      "race_no": 2,
+      "result_first": {
+        "no": 12,
+        "name": "金鼓大班"
+      },
+      "result_second": {
+        "no": 7,
+        "name": "太子"
+      },
+      "quinella_payout": 1071.5
+    },
+    {
+      "race_no": 3,
+      "result_first": {
+        "no": 3,
+        "name": "大回報"
+      },
+      "result_second": {
+        "no": 4,
+        "name": "昭易搵"
+      },
+      "quinella_payout": 1486
+    },
+    {
+      "race_no": 4,
+      "result_first": {
+        "no": 2,
+        "name": "數字天文"
+      },
+      "result_second": {
+        "no": 5,
+        "name": "天將龍駒"
+      },
+      "quinella_payout": 368
+    },
+    {
+      "race_no": 5,
+      "result_first": {
+        "no": 1,
+        "name": "嘉應高昇"
+      },
+      "result_second": {
+        "no": 3,
+        "name": "精算暴雪"
+      },
+      "quinella_payout": 20.5
+    },
+    {
+      "race_no": 6,
+      "result_first": {
+        "no": 5,
+        "name": "天星"
+      },
+      "result_second": {
+        "no": 11,
+        "name": "仁仁有餘"
+      },
+      "quinella_payout": 505
+    },
+    {
+      "race_no": 7,
+      "result_first": {
+        "no": 8,
+        "name": "小鳥天堂"
+      },
+      "result_second": {
+        "no": 4,
+        "name": "驕陽明駒"
+      },
+      "quinella_payout": 489
+    },
+    {
+      "race_no": 8,
+      "result_first": {
+        "no": 11,
+        "name": "大至尊"
+      },
+      "result_second": {
+        "no": 1,
+        "name": "旋律套曲"
+      },
+      "quinella_payout": 762.5
+    },
+    {
+      "race_no": 9,
+      "result_first": {
+        "no": 6,
+        "name": "嘉應耀昇"
+      },
+      "result_second": {
+        "no": 4,
+        "name": "伯樂之星"
+      },
+      "quinella_payout": 336
+    },
+    {
+      "race_no": 10,
+      "result_first": {
+        "no": 14,
+        "name": "實力股"
+      },
+      "result_second": {
+        "no": 2,
+        "name": "好友心得"
+      },
+      "quinella_payout": 4057.5
+    }
+  ]
+}
