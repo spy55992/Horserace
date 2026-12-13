@@ -1,0 +1,236 @@
+{
+  "ai": "chatgpt",
+  "date": "2026-12-13",
+  "venue": "沙田",
+  "strategy_version": "v2-top3-wet",
+  "strategy_note": "每場按入三甲機會排序，逐匹計算是否入前三名。未採用賠率或當日賽果。按近績、同程、能量、檔位及負磅等比較，再按濕地往績及海外馬場地適應資料人工調整。濕地樣本有限，未校準概率。",
+  "track": {
+    "as_of": "2026-12-13T11:54:00+08:00",
+    "course": "草地 A+3",
+    "going": "好地至黏地",
+    "rain_mm_since_0900": 12.2,
+    "source": "https://racing.hkjc.com/zh-hk/local/info/windtracker"
+  },
+  "races": [
+    {
+      "race_no": 1,
+      "picks": [
+        {
+          "no": 10,
+          "name": "馬馳登"
+        },
+        {
+          "no": 2,
+          "name": "小吉"
+        },
+        {
+          "no": 4,
+          "name": "龍之悅"
+        }
+      ],
+      "reasoning": "馬馳登曾在沙田同程好黏地跑第二。小吉上仗同程勝出。龍之悅曾在沙田1400米好黏地跑第三，今次縮程。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=1&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=1"
+      ]
+    },
+    {
+      "race_no": 2,
+      "picks": [
+        {
+          "no": 5,
+          "name": "熱氣球"
+        },
+        {
+          "no": 8,
+          "name": "赤雲武士"
+        },
+        {
+          "no": 4,
+          "name": "領駿精彩"
+        }
+      ],
+      "reasoning": "熱氣球近兩次同程一冠一亞。赤雲武士初出跑第三，增程待驗。領駿精彩排6檔配潘頓。濕地證據有限。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=2&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=2"
+      ]
+    },
+    {
+      "race_no": 3,
+      "picks": [
+        {
+          "no": 1,
+          "name": "嘉應傳承"
+        },
+        {
+          "no": 3,
+          "name": "大回報"
+        },
+        {
+          "no": 6,
+          "name": "旌採"
+        }
+      ],
+      "reasoning": "嘉應傳承有同程亞季紀錄兼排2檔。大回報曾在好黏地1600米跑第二，近三仗一冠兩亞。旌採三連勝，今次增程。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=3&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=3"
+      ]
+    },
+    {
+      "race_no": 4,
+      "picks": [
+        {
+          "no": 11,
+          "name": "切利尼"
+        },
+        {
+          "no": 1,
+          "name": "遠飛標槍"
+        },
+        {
+          "no": 10,
+          "name": "活生生"
+        }
+      ],
+      "reasoning": "切利尼國際評分123，負121磅。遠飛標槍兩屆香港瓶一冠一亞。活生生負122磅，與切利尼均能應付偏軟場地。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=4&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=4"
+      ]
+    },
+    {
+      "race_no": 5,
+      "picks": [
+        {
+          "no": 1,
+          "name": "嘉應高昇"
+        },
+        {
+          "no": 3,
+          "name": "精算暴雪"
+        },
+        {
+          "no": 8,
+          "name": "純魔法"
+        }
+      ],
+      "reasoning": "嘉應高昇國際評分135，同程優勢大。精算暴雪近兩次同程一冠一亞。純魔法可應付乾濕地，排5檔負122磅。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=5&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=5"
+      ]
+    },
+    {
+      "race_no": 6,
+      "picks": [
+        {
+          "no": 9,
+          "name": "巴閉精"
+        },
+        {
+          "no": 5,
+          "name": "天星"
+        },
+        {
+          "no": 11,
+          "name": "仁仁有餘"
+        }
+      ],
+      "reasoning": "巴閉精三次好黏地1200米兩冠一亞，今次1400米排14檔。天星近兩仗同程亞季，但曾在同程好黏地跑第13。仁仁有餘上仗同程第二。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=6&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=6"
+      ]
+    },
+    {
+      "race_no": 7,
+      "picks": [
+        {
+          "no": 1,
+          "name": "祝願"
+        },
+        {
+          "no": 13,
+          "name": "星茴香"
+        },
+        {
+          "no": 12,
+          "name": "培育佳法"
+        }
+      ],
+      "reasoning": "祝願近四次同程全入三甲。星茴香曾在受雨影響場地表現不俗。培育佳法擅軟地，排3檔，但國際評分較低。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=7&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=7"
+      ]
+    },
+    {
+      "race_no": 8,
+      "picks": [
+        {
+          "no": 13,
+          "name": "劇唱一姐"
+        },
+        {
+          "no": 1,
+          "name": "旋律套曲"
+        },
+        {
+          "no": 2,
+          "name": "星羅圖"
+        }
+      ],
+      "reasoning": "劇唱一姐乾濕皆宜，負122磅。旋律套曲國際評分125，軟地經驗少。星羅圖曾勝軟地，較適合乾快地。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=8&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=8"
+      ]
+    },
+    {
+      "race_no": 9,
+      "picks": [
+        {
+          "no": 6,
+          "name": "嘉應耀昇"
+        },
+        {
+          "no": 3,
+          "name": "巴基之勝"
+        },
+        {
+          "no": 14,
+          "name": "包裝醒目"
+        }
+      ],
+      "reasoning": "嘉應耀昇三戰全勝，今次增程。巴基之勝曾在沙田同程好黏地跑第二。包裝醒目兩戰一冠一亞，負119磅。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=9&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=9"
+      ]
+    },
+    {
+      "race_no": 10,
+      "picks": [
+        {
+          "no": 11,
+          "name": "綫路英雄"
+        },
+        {
+          "no": 14,
+          "name": "實力股"
+        },
+        {
+          "no": 5,
+          "name": "喜慶寶"
+        }
+      ],
+      "reasoning": "綫路英雄所查七次同程六次入三甲。實力股在1200米好黏地一冠一季，今次增程。喜慶寶近六仗五次入三甲。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?RaceNo=10&Racecourse=ST&racedate=2026%2F12%2F13",
+        "https://racing.hkjc.com/zh-hk/local/info/speedpro/formguide?raceno=10"
+      ]
+    }
+  ]
+}
