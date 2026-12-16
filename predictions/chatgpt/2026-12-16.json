@@ -1,0 +1,34 @@
+{
+  "ai": "chatgpt",
+  "date": "2026-12-16",
+  "venue": "跑馬地",
+  "strategy_version": "v3-rolling-pre-race",
+  "strategy_note": "按用戶特別指示，R1開跑後補交，只提交尚未開跑場次；不回填R1。獨立分析，不使用賠率及當日賽果；比較同場同程、檔位、實負磅、傷患通過日期、晨操及上仗事件。逐場提交，已提交場次保持不變。",
+  "races": [
+    {
+      "race_no": 2,
+      "picks": [
+        {
+          "no": 1,
+          "name": "佳佳友"
+        },
+        {
+          "no": 10,
+          "name": "陸小鳳"
+        },
+        {
+          "no": 4,
+          "name": "辣得金"
+        }
+      ],
+      "reasoning": "1上仗同程第2，續配黃寶妮實負128磅，體重1150；舊韌帶傷10月29日通過，惟8檔較上次2檔不利。10上仗同C欄1000米第3，與金誠剛續配，125磅、1071磅，12月5日草地快操53.4。4同程9月曾勝，11月18日由11檔跑第8只負2馬位，今2檔、減磅後125磅、1133磅，12月13日快操56.8。9飈誌有同程兩季及上仗受阻，但呼吸道與肺部舊患已通過，較4缺同程勝績；6有兩次同程近績但12檔及舊氣管出血紀錄。未用賠率欄。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/16&Racecourse=HV&RaceNo=2",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/16&Racecourse=HV&RaceNo=2",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/16&Racecourse=HV&RaceNo=2",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/16&Racecourse=HV&RaceNo=2",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/16&Racecourse=HV&RaceNo=2"
+      ]
+    }
+  ]
+}
