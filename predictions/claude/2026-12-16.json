@@ -1,0 +1,153 @@
+{
+  "ai": "claude",
+  "date": "2026-12-16",
+  "venue": "跑馬地",
+  "strategy_version": "v2",
+  "strategy_note": "R1 18:40 已開跑，只交 R2–R9。呢版喺 18:58（香港時間）R2 開跑前貼咗喺 project thread，之後冇改過；20:06 先上傳 GitHub。冇用賠率。資料來源：The Standard 賽前分析（排位、近績、同場對壘、試閘、騎師）。未查排位體重、傷患、晨操。部分馬名只有英文名。",
+  "races": [
+    {
+      "race_no": 2,
+      "picks": [
+        {
+          "no": 8,
+          "name": "Zeta Hedge"
+        },
+        {
+          "no": 9,
+          "name": "Iconical"
+        },
+        {
+          "no": 11,
+          "name": "Solar River"
+        }
+      ],
+      "reasoning": "8 排1檔、以往多次被外檔害；9 上兩仗同程只敗一頭位、內檔；11 改抽中檔、四仗前跑第2"
+    },
+    {
+      "race_no": 3,
+      "picks": [
+        {
+          "no": 4,
+          "name": "Falcon Hunter"
+        },
+        {
+          "no": 1,
+          "name": "Honest Witness"
+        },
+        {
+          "no": 2,
+          "name": "Vulcanus"
+        }
+      ],
+      "reasoning": "4 狀態大勇、爭三連勝；1 可主動放前避開早段壓力；2 排2檔，8仗前同檔喺較強班跑得好"
+    },
+    {
+      "race_no": 4,
+      "picks": [
+        {
+          "no": 3,
+          "name": "Kingly Demeanor"
+        },
+        {
+          "no": 4,
+          "name": "家樂寶駒"
+        },
+        {
+          "no": 11,
+          "name": "Take Action"
+        }
+      ],
+      "reasoning": "3 爭三連勝、應可輕鬆領放；4 上仗跑第2輸俾3、第三仗；11 兩仗前同場對壘後加程跑第3"
+    },
+    {
+      "race_no": 5,
+      "picks": [
+        {
+          "no": 2,
+          "name": "Golden Champ"
+        },
+        {
+          "no": 6,
+          "name": "Stanley Express"
+        },
+        {
+          "no": 7,
+          "name": "Better And Better"
+        }
+      ],
+      "reasoning": "2 上仗9檔後上跑第6、今排4檔可貼近；6 轉馬房後進步、兩仗前跑馬地第3；7 上仗輕鬆勝出"
+    },
+    {
+      "race_no": 6,
+      "picks": [
+        {
+          "no": 5,
+          "name": "Well Enough"
+        },
+        {
+          "no": 2,
+          "name": "Stormi"
+        },
+        {
+          "no": 10,
+          "name": "Fortune Star"
+        }
+      ],
+      "reasoning": "5 四歲馬評分有利、上兩仗走位差；2 喜放頭、可控制步速；10 排1檔、連續兩仗輸一頸位入位"
+    },
+    {
+      "race_no": 7,
+      "picks": [
+        {
+          "no": 1,
+          "name": "Speedy Power"
+        },
+        {
+          "no": 11,
+          "name": "Quick Contribution"
+        },
+        {
+          "no": 6,
+          "name": "Hero Mastermind"
+        }
+      ],
+      "reasoning": "1 今季4戰2勝、多數抽外檔、今排4檔；11 上仗終於勝出、排2檔；6 上仗一放到底勝出、出賽少有上升空間"
+    },
+    {
+      "race_no": 8,
+      "picks": [
+        {
+          "no": 3,
+          "name": "Aurio"
+        },
+        {
+          "no": 11,
+          "name": "Young Achiever"
+        },
+        {
+          "no": 2,
+          "name": "Happy Boss"
+        }
+      ],
+      "reasoning": "3 近績顯示已準備好、首次跑1650米；11 排1檔、重戴眼罩、上次跑馬地跑第3；2 上仗12檔推前後難追"
+    },
+    {
+      "race_no": 9,
+      "picks": [
+        {
+          "no": 7,
+          "name": "飛馬座"
+        },
+        {
+          "no": 8,
+          "name": "佐治傳奇"
+        },
+        {
+          "no": 3,
+          "name": "Lightness Of Music"
+        }
+      ],
+      "reasoning": "7 由11檔改排2檔、上仗只輸兩個位跑第2；8 轉會後穩定、升班減磅；3 排4檔有步速影響力"
+    }
+  ]
+}
