@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-16",
+  "venue": "跑馬地",
+  "races": [
+    {
+      "race_no": 1,
+      "result_first": {
+        "no": 12,
+        "name": "幸運同行"
+      },
+      "result_second": {
+        "no": 1,
+        "name": "機緣燦爛"
+      },
+      "quinella_payout": 2872.5
+    },
+    {
+      "race_no": 2,
+      "result_first": {
+        "no": 2,
+        "name": "經典多寶"
+      },
+      "result_second": {
+        "no": 1,
+        "name": "佳佳友"
+      },
+      "quinella_payout": 532.5
+    },
+    {
+      "race_no": 3,
+      "result_first": {
+        "no": 8,
+        "name": "老鼠斑"
+      },
+      "result_second": {
+        "no": 4,
+        "name": "靖哥哥"
+      },
+      "quinella_payout": 63.5
+    },
+    {
+      "race_no": 4,
+      "result_first": {
+        "no": 5,
+        "name": "捷駿"
+      },
+      "result_second": {
+        "no": 4,
+        "name": "家樂寶駒"
+      },
+      "quinella_payout": 380.5
+    },
+    {
+      "race_no": 5,
+      "result_first": {
+        "no": 2,
+        "name": "黃金大亨"
+      },
+      "result_second": {
+        "no": 5,
+        "name": "雙星報喜"
+      },
+      "quinella_payout": 272
+    },
+    {
+      "race_no": 6,
+      "result_first": {
+        "no": 9,
+        "name": "勁步速"
+      },
+      "result_second": {
+        "no": 1,
+        "name": "星願無限"
+      },
+      "quinella_payout": 299
+    },
+    {
+      "race_no": 7,
+      "result_first": {
+        "no": 7,
+        "name": "天福"
+      },
+      "result_second": {
+        "no": 1,
+        "name": "閃電奇駿"
+      },
+      "quinella_payout": 97.5
+    },
+    {
+      "race_no": 8,
+      "result_first": {
+        "no": 6,
+        "name": "相映紅"
+      },
+      "result_second": {
+        "no": 2,
+        "name": "開心老闆"
+      },
+      "quinella_payout": 89.5
+    },
+    {
+      "race_no": 9,
+      "result_first": {
+        "no": 2,
+        "name": "福進"
+      },
+      "result_second": {
+        "no": 8,
+        "name": "佐治傳奇"
+      },
+      "quinella_payout": 103.5
+    }
+  ]
+}
