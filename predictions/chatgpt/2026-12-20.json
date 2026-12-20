@@ -1,0 +1,299 @@
+{
+  "ai": "chatgpt",
+  "date": "2026-12-20",
+  "venue": "沙田",
+  "strategy_version": "2026-12-20",
+  "strategy_note": "三匹連贏盒子，不分名次；不使用賠率或其他AI預測。以同班同程同跑道、直接對壘及競賽事件為主，配合檔位、負磅、排位馬匹體重、試閘、晨操及傷患紀錄；草地C+3、好地；R4及R5全天候跑道。R1同場對壘頁無紀錄，以個別馬匹往績補核。未建立校準命中概率，新增程及初出馬較不確定。",
+  "races": [
+    {
+      "race_no": 1,
+      "picks": [
+        {
+          "no": 6,
+          "name": "逍遙"
+        },
+        {
+          "no": 1,
+          "name": "精算無雙"
+        },
+        {
+          "no": 2,
+          "name": "星系之錶"
+        }
+      ],
+      "reasoning": "逍遙初出同場第三，曾受阻及稚嫩，今2檔128磅、馬重1155，12月3日泥地1200試閘首名；精算無雙同場勝出，今14檔135磅、1138，增7磅且增程有風險；星系之錶近三仗2/5/2，5檔129磅、1232，有前速。三匹均有直接往績比較，初跑1400仍有變數。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=1",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=1",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=1",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=1",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=1",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L438",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L509",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2026_M008",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L388"
+      ]
+    },
+    {
+      "race_no": 2,
+      "picks": [
+        {
+          "no": 14,
+          "name": "快樂老撾"
+        },
+        {
+          "no": 11,
+          "name": "發財金戈"
+        },
+        {
+          "no": 2,
+          "name": "明亮天下"
+        }
+      ],
+      "reasoning": "快樂老撾近績穩定，4檔負118磅、馬重1215，曾沙田1400軟地第三，舊膝腿傷已通過檢驗；發財金戈近六仗四次入前三，今128磅、1217、14檔，但曾沙田1600由12檔跑第二，上仗失蹄仍第三，14日操52.9；明亮天下同程同欄四班14檔跑第四，今降班5檔134磅、1008，惟試閘包尾、舊傷及流血紀錄已通過檢驗。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=2",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=2",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=2",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=2",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=2"
+      ]
+    },
+    {
+      "race_no": 3,
+      "picks": [
+        {
+          "no": 2,
+          "name": "好好運"
+        },
+        {
+          "no": 14,
+          "name": "飛來霸"
+        },
+        {
+          "no": 4,
+          "name": "常嚐發財"
+        }
+      ],
+      "reasoning": "好好運初出沙田1000勝出，今134磅、11檔、1096，加7磅，近期操51.5；飛來霸上仗同場第三，曾同欄1000第二，4檔124磅、1088，舊傷已通過檢驗；常嚐發財曾同欄勝出，上仗碰撞仍第四，14檔129磅、1124，直路賽外檔不直接扣分。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=3",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=3",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=3",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=3",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=3"
+      ]
+    },
+    {
+      "race_no": 4,
+      "picks": [
+        {
+          "no": 6,
+          "name": "勝在當下"
+        },
+        {
+          "no": 9,
+          "name": "大浪園田"
+        },
+        {
+          "no": 11,
+          "name": "猛將兄"
+        }
+      ],
+      "reasoning": "勝在當下最近同泥地1200勝出，今6檔133磅、1109，加7磅但保留騎師，17日操55.5；大浪園田近期同程3/4/3且曾勝，今3檔129磅、1075，上次受阻，16日操52.0，舊左腿傷已通過檢驗；猛將兄與勝在當下同場第二，曾同程第三，7檔125磅、1143，潘頓策騎，舊骨盆及肌腱傷已通過檢驗。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=4",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=4",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=4",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=4",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=4"
+      ]
+    },
+    {
+      "race_no": 5,
+      "picks": [
+        {
+          "no": 3,
+          "name": "肯佩斯"
+        },
+        {
+          "no": 6,
+          "name": "正本善心"
+        },
+        {
+          "no": 10,
+          "name": "年少首領"
+        }
+      ],
+      "reasoning": "肯佩斯近兩次泥地同程勝出，轉回合適跑道，7檔125磅、1156，15日操54.0；正本善心初出泥地1200由11檔兼遇碰撞仍第三，今5檔122磅、1093，潘頓配搭，17日操55.9，入口前心律不整紀錄需留意；年少首領香港初出，1檔119磅、1153，泥地1200試閘第二及第一，舊右前球節傷11月3日已通過檢驗，實戰未證明。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=5",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=5",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=5",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=5",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=5",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2023_J265",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2026_M137",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L545"
+      ]
+    },
+    {
+      "race_no": 6,
+      "picks": [
+        {
+          "no": 3,
+          "name": "錶之光速"
+        },
+        {
+          "no": 10,
+          "name": "成就非凡"
+        },
+        {
+          "no": 11,
+          "name": "飛馬精英"
+        }
+      ],
+      "reasoning": "錶之光速上仗同程14檔遇碰撞仍勝，今3檔133磅、1162，加6磅，試閘第一；成就非凡上仗同程14檔得第二，今5檔128磅、1176，試閘勝出，首次配戴羊毛面箍及繫舌帶；飛馬精英近兩仗均第三，包括直接同場，曾同欄第四，今8檔128磅、1185，初戴開縫眼罩，17日操1.24.7。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=6",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=6",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=6",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=6",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=6"
+      ]
+    },
+    {
+      "race_no": 7,
+      "picks": [
+        {
+          "no": 13,
+          "name": "開心三多"
+        },
+        {
+          "no": 5,
+          "name": "澄心知遇"
+        },
+        {
+          "no": 6,
+          "name": "華麗再贏"
+        }
+      ],
+      "reasoning": "開心三多上仗由12檔同程僅負澄心知遇得第二，今10檔117磅、1029，近績穩定，舊傷已通過檢驗；澄心知遇同程勝出、前仗同程第二，11檔131磅、1040，加6磅，17日操55.6；華麗再贏曾沙田1600由3檔跑第三，上次多次受阻兼走外疊，今重回3檔128磅、1054，17日操56.1。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=7",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=7",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=7",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=7",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=7"
+      ]
+    },
+    {
+      "race_no": 8,
+      "picks": [
+        {
+          "no": 7,
+          "name": "空中霸王"
+        },
+        {
+          "no": 11,
+          "name": "皮具英雄"
+        },
+        {
+          "no": 1,
+          "name": "風耀奪標"
+        }
+      ],
+      "reasoning": "空中霸王上仗同程11檔第三，今轉3檔124磅、1024，17日操57.5；皮具英雄同場遇碰撞仍第四，今4檔123磅、1040，操57.3，有望縮窄差距；風耀奪標上仗同程勝出，今135磅加6磅兼14檔，前速能否順利發揮是風險，仍保留已證實同程能力。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=8",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=8",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=8",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=8",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=8"
+      ]
+    },
+    {
+      "race_no": 9,
+      "picks": [
+        {
+          "no": 1,
+          "name": "同心同樂"
+        },
+        {
+          "no": 12,
+          "name": "手機錶能"
+        },
+        {
+          "no": 2,
+          "name": "競駿戰神"
+        }
+      ],
+      "reasoning": "同心同樂上仗同欄1400經研訊後獲冠軍，今2檔實負128磅、1159，加5磅，15日操53.5；手機錶能同欄1400四班受阻仍勝2又3/4馬位，今升班但4檔122磅、1270，較上仗增6磅；競駿戰神近兩仗沙田1200一冠一季，上仗受阻，10檔131磅、1134，17日操57.1，增程未證明。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=9",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=9",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=9",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=9",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=9",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L478",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2026_M157",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L287",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L293"
+      ]
+    },
+    {
+      "race_no": 10,
+      "picks": [
+        {
+          "no": 2,
+          "name": "致力之城"
+        },
+        {
+          "no": 3,
+          "name": "興馳千里"
+        },
+        {
+          "no": 5,
+          "name": "玩笑"
+        }
+      ],
+      "reasoning": "致力之城六仗悉數跑前二，上仗碰撞仍勝，今8檔132磅、1072，加9磅需留意，17日操27.8；興馳千里上仗第二、曾同欄1200第二，7檔131磅、1064，18日操56.4；玩笑11月14日同程由9檔勝出，今1檔128磅、1202，上仗1000第三，17日操56.2，舊鼻出血紀錄8月31日已通過檢驗。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=10",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=10",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=10",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=10",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=10"
+      ]
+    },
+    {
+      "race_no": 11,
+      "picks": [
+        {
+          "no": 5,
+          "name": "嵐臣"
+        },
+        {
+          "no": 2,
+          "name": "千帆駒"
+        },
+        {
+          "no": 14,
+          "name": "香港仔"
+        }
+      ],
+      "reasoning": "嵐臣近六仗全入前三，上仗1400勝出，今7檔134磅、1157，加8磅，17日草地操56.2，增程未驗證；千帆駒上仗同程二班第三，今降班8檔135磅、1149，舊出血紀錄9月21日已通過檢驗；香港仔曾同班1600由14檔跑第三，今1檔輕磅、1198，最近第三，17日操57.2。",
+      "sources": [
+        "https://racing.hkjc.com/zh-hk/local/information/racecard?racedate=2026/12/20&Racecourse=ST&RaceNo=11",
+        "https://racing.hkjc.com/zh-hk/local/information/localtrackwork?racedate=2026/12/20&Racecourse=ST&RaceNo=11",
+        "https://racing.hkjc.com/zh-hk/local/information/formline?racedate=2026/12/20&Racecourse=ST&RaceNo=11",
+        "https://racing.hkjc.com/zh-hk/local/information/racereportext?racedate=2026/12/20&Racecourse=ST&RaceNo=11",
+        "https://racing.hkjc.com/zh-hk/local/information/veterinaryrecord?racedate=2026/12/20&Racecourse=ST&RaceNo=11",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L232",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2024_K400",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2024_K438",
+        "https://racing.hkjc.com/zh-hk/local/information/horse?horseid=HK_2025_L283"
+      ]
+    }
+  ]
+}
